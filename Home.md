@@ -1,0 +1,1 @@
+In order to use Tonic to begin to unify the editorial experience between the front end and backend, you must have Gin available on the site and also fully enabled. If Gin is not enabled, Tonic will not activate.
